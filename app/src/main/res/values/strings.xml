@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Nonograms</string>
+    <string name="toggle_x">TOGGLE X</string>
+    <string name="black_square">BLACK SQUARE</string>
+</resources>
